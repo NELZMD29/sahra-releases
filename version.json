@@ -1,15 +1,1 @@
-{
-  "apk_url": "https://github.com/NELZMD29/sahra-releases/releases/download/v1.6.30/app-release.apk",
-  "changelog_ar": "ريل الأفلام والمسلسلات صار بترتيب الأحدث أولًا مثل التبويب تمامًا، وريلات «الرائج الآن» صارت تعرض الوصولات الحقيقية من الفهرس — حلقات جديدة تظهر فور وصولها.",
-  "changelog_en": "Sahra 1.6.30: The Movies and Series rails are now ordered newest-first, exactly like their tabs, and the Trending Now rails now show the real arrivals from the index — new episodes appear the moment they arrive.",
-  "download_url": "https://github.com/NELZMD29/sahra-releases/releases/download/v1.6.30/app-release.apk",
-  "fallback_urls": [
-    "https://github.com/NELZMD29/sahra-releases/releases/latest/download/app-release.apk"
-  ],
-  "force_update": false,
-  "min_supported_code": 1,
-  "page_url": "https://github.com/NELZMD29/sahra-releases/releases/tag/v1.6.30",
-  "release_page": "https://github.com/NELZMD29/sahra-releases/releases/tag/v1.6.30",
-  "version_code": 56,
-  "version_name": "1.6.30"
-}
+{"apk_url":"https://github.com/NELZMD29/sahra-releases/releases/download/v1.6.31/app-release.apk","changelog_ar":"ريلات «الرائج الآن» صارت تُبنى من موجز وصولات سهرة الحقيقي على الخادم، و«المزيد» يعرض قائمة الوصولات نفسها كاملة. وتبويب الحلقات صار فيه قسم «هذا الشهر» لحلقات وصلت خلال آخر ثلاثين يومًا.","changelog_en":"Sahra 1.6.31: The Trending Now rails are now built from Sahra's real server arrivals feed, and \"More\" shows that same full arrivals list. The Episodes tab now has a \"This Month\" section for episodes that arrived in the last thirty days.","download_url":"https://github.com/NELZMD29/sahra-releases/releases/download/v1.6.31/app-release.apk","fallback_urls":["https://github.com/NELZMD29/sahra-releases/releases/latest/download/app-release.apk"],"force_update":false,"min_supported_code":1,"page_url":"https://github.com/NELZMD29/sahra-releases/releases/tag/v1.6.31","release_page":"https://github.com/NELZMD29/sahra-releases/releases/tag/v1.6.31","version_code":57,"version_name":"1.6.31"}
