@@ -15,5 +15,5 @@ jobs:
         run: |
           cat signed-chunk-* | base64 -d > app-release.apk
           sha256sum app-release.apk
-          gh release delete v1.8.33 --yes --cleanup-tag || true
-          gh release create v1.8.33 app-release.apk --title "Sahra 1.8.33" --notes "Sahra 1.8.33"
+          gh release delete v1.8.34 --yes --cleanup-tag || true
+          gh release create v1.8.34 app-release.apk --title "Sahra 1.8.34" --notes "Sahra 1.8.34"
